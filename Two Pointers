@@ -4,7 +4,7 @@
 
 The Two Pointers technique is an algorithmic approach where two pointers are used to traverse a data structure (usually an array or a string). Instead of using nested loops, two pointers help reduce the time complexity, often from O(n²) to O(n).
 
----
+----
 
 When to Use Two Pointers?
 
